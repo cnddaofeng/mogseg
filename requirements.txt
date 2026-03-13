@@ -1,0 +1,14 @@
+torch
+torchvision
+
+numpy
+opencv-python
+pillow
+tqdm
+
+insightface
+onnxruntime-gpu
+
+huggingface_hub
+scipy
+scikit-image
